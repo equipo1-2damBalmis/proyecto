@@ -8,6 +8,7 @@
 * [Septiembre 2026](#septiembre-2026)
 * [Octubre 2026](#octubre-2026)
 * [Noviembre 2026](#noviembre-2026)
+* [Diciembre 2026](#diciembre-2026)
 * [Leyenda](#leyenda)
 
 ---
@@ -65,11 +66,12 @@
 | Nov. | :dart: S11 | Actividad Scrum en clase con folio y pósits (backlog, sprints e incrementos). | ~2 h | - | - | Ver el tablero en físico ayuda a entender cómo se mueven las tareas. |
 | 10/11 | :books: S12 | Práctica Scrum con GitHub Projects en mi organización: tipo de issue `User Story` y proyecto *SungJinBot* con la plantilla *Team planning*. | 2 h | Confundía **User Story** con **Task**. | Repasar la teoría: la US es lo que quiere el usuario («Como… quiero… para…»); la Task, el trabajo del equipo. | GitHub Projects permite llevar el tablero de Scrum junto al código. |
 | 19/11 | :dart: S13 | **Comunify – Sprint 1 (Prototipado UI/UX)**: tarea 1.3, prompt de la pantalla **Chats** de la app móvil (issue #26). Dos pantallas: lista de los 4 canales fijos (Presidente, Bloque, Comunidad, Avisos) y conversación. | ~1 h | La issue no tenía descripción y no estaba claro qué incluir. | Basarme en el caso de uso *Sistema de Chats* de `PROYECTO.md` y en el boceto del equipo. | Partir del boceto común hace que todas las pantallas encajen. |
+| 19/11 | :arrows_counterclockwise: S14 | Diario de trabajo: puesta al día de septiembre a noviembre, subida a `docs/diarios` del repositorio del proyecto. | ~1 h | El diario estaba sin empezar. | Reconstruir las sesiones a partir de mis commits, entregas y la retrospectiva HADA, siguiendo el formato del ejemplo de la profesora. | Hay que rellenarlo al acabar cada sesión, no al final. |
 
 <br>
 
 ### Resumen del mes (parcial):
-* **Total de horas:** ~8 h
+* **Total de horas:** ~9 h
 * **Principales logros:**
   * Base de Scrum: roles, backlog, User Stories y sprints.
   * Prompt de la pantalla de Chats para el Sprint 1 de Comunify.
@@ -80,6 +82,25 @@
 
 ---
 
+## Diciembre 2026
+
+| Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| 01/12 | :dart: S15 | **Comunify – Sprint 2**: estudio con la profesora de la viabilidad técnica de las notificaciones y del alojamiento de la API y la base de datos en mi servidor privado de Oracle (Japón). Inicio de la data class `Aviso` en C#, Kotlin y Java. | ~2 h | Para que las notificaciones funcionen, la app tiene que estar escuchando al servidor en segundo plano. | Contrastar las opciones con la profesora antes de programar y proponer mi servidor de Oracle para alojar la API y la base de datos. | Comprobar la viabilidad técnica antes de programar evita rehacer trabajo. |
+
+<br>
+
+### Resumen del mes (parcial):
+* **Total de horas:** ~2 h
+* **Principales logros:**
+  * Viabilidad de las notificaciones y del servidor revisada con la profesora.
+* **Área de mejora:** Rellenar el diario al acabar cada sesión.
+* **Próximos objetivos:** Terminar la data class `Aviso` en los tres lenguajes y subirla a `docs/class`.
+
+[Volver al índice](#índice-de-meses)
+
+---
+
 ## Leyenda
 
-:fire: Muy productiva · :warning: Bloqueos · :dart: Objetivo concreto · :bug: Debugging · :books: Aprendizaje
+:fire: Muy productiva · :warning: Bloqueos · :dart: Objetivo concreto · :arrows_counterclockwise: Refactoring/mejoras · :bug: Debugging · :books: Aprendizaje
