@@ -87,16 +87,18 @@
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
 | 01/12 | :dart: S15 | **Comunify – Sprint 2**: estudio con la profesora de la viabilidad técnica de las notificaciones y del alojamiento de la API y la base de datos en mi servidor privado de Oracle (Japón). Inicio de la data class `Aviso` en C#, Kotlin y Java. Estructura de `docs/class/` para las clases de dominio: una carpeta por lenguaje (`csharp/`, `kotlin/`, `java/`), donde cada uno sube su clase. | ~2 h | Para que las notificaciones funcionen, la app tiene que estar escuchando al servidor en segundo plano. No estaba decidido dónde iban las clases de dominio. | Contrastar las opciones con la profesora antes de programar y proponer mi servidor de Oracle para alojar la API y la base de datos. Crear en `main` la estructura `docs/class/<lenguaje>/<Clase>` mientras no existan los proyectos de código. | Comprobar la viabilidad técnica antes de programar evita rehacer trabajo. |
+| 01/12 | :dart: S16 | **Comunify – Sprint 2**: diseño de la clase de dominio `Aviso` y versiones en C# (original), Kotlin (`data class`) y Java, con apoyo de IA. Campos: `Id`, `IdCreador`, `Titulo`, `Contenido`, `Tipo` (enum: aviso, comunicado o recordatorio de pago), `Destacado`, `Adjuntos`, `Destinos`, `FechaCreacion` y `FechaExpiracion`. Subida a `docs/class/` en mi rama y fusionada en `main`. | ~2 h | Un aviso puede ir a toda la comunidad, a un bloque o a un piso, y guardar una lista con todos los vecinos no sirve para los vecinos nuevos. | `Destinos` es una lista de `Destino` (alcance Comunidad, Bloque o Vivienda + id) que se filtra como un `WHERE` de SQL. Por defecto va a toda la comunidad, y en el código queda comentado que para limitarla hay que sustituir la lista, no añadir a ella. | Guardar el id del creador en vez del usuario entero evita repetir datos. Los enums se llaman igual en los tres lenguajes para que sirvan los mismos JSON. |
 
 <br>
 
 ### Resumen del mes (parcial):
-* **Total de horas:** ~2 h
+* **Total de horas:** ~4 h
 * **Principales logros:**
   * Viabilidad de las notificaciones y del servidor revisada con la profesora.
   * Estructura de `docs/class/` para las clases de dominio en C#, Kotlin y Java.
+  * Clase de dominio `Aviso` en C#, Kotlin y Java, en `main`.
 * **Área de mejora:** Rellenar el diario al acabar cada sesión.
-* **Próximos objetivos:** Terminar la data class `Aviso` en los tres lenguajes y subirla a `docs/class`.
+* **Próximos objetivos:** Datos de prueba JSON de `Aviso` para los mocks del Sprint 2.
 
 [Volver al índice](#índice-de-meses)
 
