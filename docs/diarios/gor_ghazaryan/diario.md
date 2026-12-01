@@ -86,7 +86,7 @@
 
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| 01/12 | :dart: S15 | **Comunify – Sprint 2**: estudio con la profesora de la viabilidad técnica de las notificaciones y del alojamiento de la API y la base de datos en mi servidor privado de Oracle (Japón). Inicio de la data class `Aviso` en C#, Kotlin y Java. | ~2 h | Para que las notificaciones funcionen, la app tiene que estar escuchando al servidor en segundo plano. | Contrastar las opciones con la profesora antes de programar y proponer mi servidor de Oracle para alojar la API y la base de datos. | Comprobar la viabilidad técnica antes de programar evita rehacer trabajo. |
+| 01/12 | :dart: S15 | **Comunify – Sprint 2**: estudio con la profesora de la viabilidad técnica de las notificaciones y del alojamiento de la API y la base de datos en mi servidor privado de Oracle (Japón). Inicio de la data class `Aviso` en C#, Kotlin y Java. Estructura de `docs/class/` para las clases de dominio: una carpeta por lenguaje (`csharp/`, `kotlin/`, `java/`), donde cada uno sube su clase. | ~2 h | Para que las notificaciones funcionen, la app tiene que estar escuchando al servidor en segundo plano. No estaba decidido dónde iban las clases de dominio. | Contrastar las opciones con la profesora antes de programar y proponer mi servidor de Oracle para alojar la API y la base de datos. Crear en `main` la estructura `docs/class/<lenguaje>/<Clase>` mientras no existan los proyectos de código. | Comprobar la viabilidad técnica antes de programar evita rehacer trabajo. |
 
 <br>
 
@@ -94,6 +94,7 @@
 * **Total de horas:** ~2 h
 * **Principales logros:**
   * Viabilidad de las notificaciones y del servidor revisada con la profesora.
+  * Estructura de `docs/class/` para las clases de dominio en C#, Kotlin y Java.
 * **Área de mejora:** Rellenar el diario al acabar cada sesión.
 * **Próximos objetivos:** Terminar la data class `Aviso` en los tres lenguajes y subirla a `docs/class`.
 
