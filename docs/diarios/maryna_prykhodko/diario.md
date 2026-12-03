@@ -61,14 +61,14 @@
 
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| 01/12 | S8 | *Pendiente* | - | - | - | - |
+| 01/12 | S8 | Reajuste del reparto de clases del modelo de dominio en equipo, asignación de nueva clase y definición de sus atributos, tipos de datos y relaciones. | 2.0 h | Necesidad de adaptar las responsabilidades entre clases tras reorganizar la estructura del proyecto. | Revisión conjunta de la estructura del proyecto. | Mantener el modelo de dominio flexible y bien documentado antes de codificar evita refactorizaciones costosas más adelante. |
 
 <br>
 
 ### Resumen del mes:
-* **Total de horas:** *Pendiente*
-* **Principales logros:** *Pendiente*
-* **Área de mejora:** *Pendiente*
-* **Próximos objetivos:** *Pendiente*
+* **Total de horas:** 3 h
+* **Principales logros:** Reorganización del modelo de dominio en equipo y definición completa de la nueva clase asignada (atributos, métodos y relaciones).
+* **Área de mejora:** Agilizar la sincronización de cambios estructurales del modelo entre todos los miembros del equipo.
+* **Próximos objetivos:** Definicion de todas las clases del proyecto completa
 
 [Volver al índice](#índice-de-meses)
