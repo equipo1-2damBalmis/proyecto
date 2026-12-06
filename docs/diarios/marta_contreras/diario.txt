@@ -1,7 +1,0 @@
-# :notebook: Bitácora de trabajo · Marta Contreras
-
-> **Proyecto 2º DAM** · IES Doctor Balmis · Equipo 1  
-> **Alumno:** Marta Contreras · **Grupo:** 2DAM *(B)*  
-> **Repositorio:** `equipo1-2damBalmis/proyecto`
-
----
