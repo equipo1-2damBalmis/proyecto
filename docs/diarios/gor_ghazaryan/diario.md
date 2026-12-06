@@ -8,6 +8,7 @@
 * [Septiembre 2026](#septiembre-2026)
 * [Octubre 2026](#octubre-2026)
 * [Noviembre 2026](#noviembre-2026)
+* [Diciembre 2026](#diciembre-2026)
 * [Leyenda](#leyenda)
 
 ---
@@ -65,11 +66,12 @@
 | Nov. | :dart: S11 | Actividad Scrum en clase con folio y pósits (backlog, sprints e incrementos). | ~2 h | - | - | Ver el tablero en físico ayuda a entender cómo se mueven las tareas. |
 | 10/11 | :books: S12 | Práctica Scrum con GitHub Projects en mi organización: tipo de issue `User Story` y proyecto *SungJinBot* con la plantilla *Team planning*. | 2 h | Confundía **User Story** con **Task**. | Repasar la teoría: la US es lo que quiere el usuario («Como… quiero… para…»); la Task, el trabajo del equipo. | GitHub Projects permite llevar el tablero de Scrum junto al código. |
 | 19/11 | :dart: S13 | **Comunify – Sprint 1 (Prototipado UI/UX)**: tarea 1.3, prompt de la pantalla **Chats** de la app móvil (issue #26). Dos pantallas: lista de los 4 canales fijos (Presidente, Bloque, Comunidad, Avisos) y conversación. | ~1 h | La issue no tenía descripción y no estaba claro qué incluir. | Basarme en el caso de uso *Sistema de Chats* de `PROYECTO.md` y en el boceto del equipo. | Partir del boceto común hace que todas las pantallas encajen. |
+| 19/11 | :arrows_counterclockwise: S14 | Diario de trabajo: puesta al día de septiembre a noviembre, subida a `docs/diarios` del repositorio del proyecto. | ~1 h | El diario estaba sin empezar. | Reconstruir las sesiones a partir de mis commits, entregas y la retrospectiva HADA, siguiendo el formato del ejemplo de la profesora. | Hay que rellenarlo al acabar cada sesión, no al final. |
 
 <br>
 
 ### Resumen del mes (parcial):
-* **Total de horas:** ~8 h
+* **Total de horas:** ~9 h
 * **Principales logros:**
   * Base de Scrum: roles, backlog, User Stories y sprints.
   * Prompt de la pantalla de Chats para el Sprint 1 de Comunify.
@@ -80,6 +82,29 @@
 
 ---
 
+## Diciembre 2026
+
+| Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| 01/12 | :dart: S15 | **Comunify – Sprint 2**: estudio con la profesora de la viabilidad técnica de las notificaciones y del alojamiento de la API y la base de datos en mi servidor privado de Oracle (Japón). Inicio de la data class `Aviso` en C#, Kotlin y Java. Estructura de `docs/class/` para las clases de dominio: una carpeta por lenguaje (`csharp/`, `kotlin/`, `java/`), donde cada uno sube su clase. | ~2 h | Para que las notificaciones funcionen, la app tiene que estar escuchando al servidor en segundo plano. No estaba decidido dónde iban las clases de dominio. | Contrastar las opciones con la profesora antes de programar y proponer mi servidor de Oracle para alojar la API y la base de datos. Crear en `main` la estructura `docs/class/<lenguaje>/<Clase>` mientras no existan los proyectos de código. | Comprobar la viabilidad técnica antes de programar evita rehacer trabajo. |
+| 01/12 | :dart: S16 | **Comunify – Sprint 2**: diseño de la clase de dominio `Aviso` y versiones en C# (original), Kotlin (`data class`) y Java, con apoyo de IA. Campos: `Id`, `IdCreador`, `Titulo`, `Contenido`, `Tipo` (enum: aviso, comunicado o recordatorio de pago), `Destacado`, `Adjuntos`, `Destinos`, `FechaCreacion` y `FechaExpiracion`. Subida a `docs/class/` en mi rama y fusionada en `main`. | ~2 h | Un aviso puede ir a toda la comunidad, a un bloque o a un piso, y guardar una lista con todos los vecinos no sirve para los vecinos nuevos. | `Destinos` es una lista de `Destino` (alcance Comunidad, Bloque o Vivienda + id) que se filtra como un `WHERE` de SQL. Por defecto va a toda la comunidad, y en el código queda comentado que para limitarla hay que sustituir la lista, no añadir a ella. | Guardar el id del creador en vez del usuario entero evita repetir datos. Los enums se llaman igual en los tres lenguajes para que sirvan los mismos JSON. |
+| 03/12 | :arrows_counterclockwise: S17 | **Comunify – Sprint 2** (mini sesión dentro de la hora de PMDM; la profesora es la misma y ese día se dedicó a ejercicios de PMDM): traer `main` a mi rama tras la reorganización de Izan, en la que `docs/class/` desaparece y cada `Aviso` pasa a la carpeta de código de su lenguaje (`frontend-wpf/`, `frontend-android/` y `backend-java/`). Creación de `AvisoMock` en C#, Kotlin y Java, con los mismos atributos y constructor que `Aviso`, para los mocks. Subida a mi rama y fusionada en `main`. | ~30 min | La estructura de `docs/class/` que propuse ya no se sigue. En `AvisoMock` no se ven declarados `TipoAviso`, `Alcance` ni `Destino`. | Merge de `main` en mi rama sin conflictos y `AvisoMock` junto a cada `Aviso`. `AvisoMock` reutiliza los tipos de `Aviso` porque, al estar declarados fuera de la clase, se pueden usar en todo el proyecto (en Java, como `Aviso.TipoAviso`, porque van dentro de la clase). | Igual que `UsuarioMock` en PMDM, la clase mock separa el modelo de la fuente de datos, aunque ahora tengan los mismos campos. Al cambiar el mock por la API, solo se toca la capa de datos. |
+
+<br>
+
+### Resumen del mes (parcial):
+* **Total de horas:** ~4 h 30 min
+* **Principales logros:**
+  * Viabilidad de las notificaciones y del servidor revisada con la profesora.
+  * Estructura de `docs/class/` para las clases de dominio en C#, Kotlin y Java (sustituida el 03/12 por las carpetas de código de cada lenguaje).
+  * Clase de dominio `Aviso` y su `AvisoMock` en C#, Kotlin y Java, en `main`.
+* **Área de mejora:** Rellenar el diario al acabar cada sesión.
+* **Próximos objetivos:** Evaluación individual del Sprint 2 y DaoMock y Repository de `Aviso` cuando exista el proyecto Android.
+
+[Volver al índice](#índice-de-meses)
+
+---
+
 ## Leyenda
 
-:fire: Muy productiva · :warning: Bloqueos · :dart: Objetivo concreto · :bug: Debugging · :books: Aprendizaje
+:fire: Muy productiva · :warning: Bloqueos · :dart: Objetivo concreto · :arrows_counterclockwise: Refactoring/mejoras · :bug: Debugging · :books: Aprendizaje

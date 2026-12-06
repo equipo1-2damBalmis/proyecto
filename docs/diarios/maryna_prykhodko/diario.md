@@ -7,6 +7,7 @@
 ## Índice de Meses
 * [Octubre 2026](#octubre-2026)
 * [Noviembre 2026](#noviembre-2026)
+* [Diciembre 2026](#diciembre-2026)
 
 ---
 
@@ -21,7 +22,7 @@
 
 <br>
 
-### Resumen del mes (parcial):
+### Resumen del mes:
 * **Total de horas:** 9 h
 * **Principales logros:**
   * Implementación completa del menú por consola y el registro de nuevas tareas en C#.
@@ -37,14 +38,37 @@
 
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
-| *Pendiente* | S5 | Próximas tareas del Sprint 2 | - | - | - | - |
+| 03/11 | S5 | Práctica de metodología SCRUM en equipo y creación de un proyecto de prueba para aplicar la dinámica de sprints. | 2.0 h | Dificultad inicial para estimar tiempos y dividir tareas de forma equilibrada entre los roles del equipo. | Definición clara de criterios de aceptación y división del trabajo en tareas pequeñas y medibles. | Practicar SCRUM en un proyecto de prueba facilita la coordinación antes de abordar el desarrollo real. |
+| 12/11 | S6 | Preparación y redacción de prompts detallados para el prototipado de pantallas del proyecto Comunify. | 2.0 h | Ambigüedad en las primeras descripciones visuales, provocando elementos desalineados o etiquetas genéricas. | Estructuración detallada por contenedores, jerarquía clara y fijación exacta de los textos de la interfaz. | Un prompt bien estructurado y sin ambigüedades reduce iteraciones y mantiene la coherencia visual entre vistas. |
+| 17/11 | S7 | Reparto de las clases del modelo de dominio entre los miembros del equipo y estudio del uso de la IA aplicada al desarrollo. | 2.0 h | Posibles solapamientos en atributos y relaciones entre clases asignadas a distintos compañeros. | Revisión conjunta de la estructura del dominio y definición de convenciones comunes antes de apoyarnos en IA. | La IA agiliza la generación y adaptación de código, pero requiere una arquitectura previa bien definida por el equipo. |
 
 <br>
 
 ### Resumen del mes:
-* **Total de horas:** *Pendiente*
-* **Principales logros:** *Pendiente*
-* **Área de mejora:** *Pendiente*
-* **Próximos objetivos:** *Pendiente*
+* **Total de horas:** 6 h
+* **Principales logros:**
+  * Aplicación práctica de la metodología SCRUM mediante un proyecto de entrenamiento en equipo.
+  * Elaboración de prompts estructurados para el prototipado UI/UX del proyecto Comunify.
+  * Reparto organizado de las clases del modelo de dominio e integración responsable de herramientas de IA.
+* **Área de mejora:** Afinar la precisión en las especificaciones técnicas compartidas entre los distintos módulos del equipo.
+* **Próximos objetivos:** Desarrollar las clases asignadas del modelo de dominio, preparar datos mock y avanzar en las pantallas de la aplicación.
+
+[Volver al índice](#índice-de-meses)
+
+---
+
+## Diciembre 2026
+
+| Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| 01/12 | S8 | Reajuste del reparto de clases del modelo de dominio en equipo, asignación de nueva clase y definición de sus atributos, tipos de datos y relaciones. | 2.0 h | Necesidad de adaptar las responsabilidades entre clases tras reorganizar la estructura del proyecto. | Revisión conjunta de la estructura del proyecto. | Mantener el modelo de dominio flexible y bien documentado antes de codificar evita refactorizaciones costosas más adelante. |
+
+<br>
+
+### Resumen del mes:
+* **Total de horas:** 3 h
+* **Principales logros:** Reorganización del modelo de dominio en equipo y definición completa de la nueva clase asignada (atributos, métodos y relaciones).
+* **Área de mejora:** Agilizar la sincronización de cambios estructurales del modelo entre todos los miembros del equipo.
+* **Próximos objetivos:** Definicion de todas las clases del proyecto completa
 
 [Volver al índice](#índice-de-meses)

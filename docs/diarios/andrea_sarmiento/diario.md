@@ -76,7 +76,9 @@ Esta actividad se basaba en crear un proyecto que funcionase. Dividiendonos cada
 
 ## Fases de Desarrollo
 
-| :calendar:Fecha | :pencil:Actividad | Fase de Proceso | :bulb:¿Que hemos hecho? | :clipboard:Reflexión|
-|---|---|---|---|---|
-| 19/11/26 | Prototipado UI/UX  | :green_circle: | En la clase de hoy hemos terminado algún que otro prompt y nos hemos dedicado a organizar el siguiente Sprint para que al llegar a la próxima clase ya sepamos lo que tenemos que hacer y así no nos entretenemos sin necesidad.  | Me he dado cuenta que creo que hemos mejorado nuestra comunicación. |
-| 24/11/26 | Modelo de dominio en C#, transpilación y mocks con IA  |  |  |  |
+|Sprint | :calendar:Fecha | :pencil:Actividad | Fase de Proceso | :bulb:¿Que hemos hecho? | :clipboard:Reflexión|
+|---|---|---|---|---|---|
+| 1 | 19/11/26 | Prototipado UI/UX  | :green_circle: | En la clase de hoy hemos terminado algún que otro prompt y nos hemos dedicado a organizar el siguiente Sprint para que al llegar a la próxima clase ya sepamos lo que tenemos que hacer y así no nos entretenemos sin necesidad.  | Me he dado cuenta que creo que hemos mejorado nuestra comunicación. |
+| 2 | 24/11/26 | Modelo de dominio en C#, transpilación y mocks con IA  |:white_circle:  | No hicimos nada porque nos dedicamos a repasar AD |  |
+| 2 | 01/12/26 | Modelo de dominio en C#, transpilación y mocks con IA  |:green_circle:  | En la clase de hoy me he dedicado ha terminar el prototipado de Móvil y subirlo |  |
+
