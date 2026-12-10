@@ -1,3 +1,8 @@
+package com.pmdm.comunify.data.mocks.aviso
+
+import com.pmdm.comunify.models.Alcance
+import com.pmdm.comunify.models.Destino
+import com.pmdm.comunify.models.TipoAviso
 import java.time.LocalDateTime
 
 // ============================================================

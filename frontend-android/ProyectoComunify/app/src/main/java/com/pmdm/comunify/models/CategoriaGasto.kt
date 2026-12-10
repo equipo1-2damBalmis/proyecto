@@ -1,4 +1,4 @@
-package com.balmistech.comunify.domain.model
+package com.pmdm.comunify.models
 
 /**
  * Concepto por el que se desglosa un gasto.

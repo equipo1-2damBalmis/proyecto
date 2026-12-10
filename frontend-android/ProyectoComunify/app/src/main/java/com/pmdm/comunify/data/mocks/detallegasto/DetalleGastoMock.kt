@@ -1,8 +1,8 @@
-package com.balmistech.comunify.mock
+package com.pmdm.comunify.data.mocks.detallegasto
 
-import com.balmistech.comunify.model.DetalleGasto
-import com.balmistech.comunify.model.EstadoPago
-import com.balmistech.comunify.model.MetodoPago
+import com.pmdm.comunify.models.DetalleGasto
+import com.pmdm.comunify.models.EstadoPago
+import com.pmdm.comunify.models.MetodoPago
 import java.math.BigDecimal
 import java.time.LocalDate
 

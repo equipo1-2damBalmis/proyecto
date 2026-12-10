@@ -1,4 +1,4 @@
-package com.balmistech.comunify.model
+package com.pmdm.comunify.models
 
 enum class EstadoPago(val nombreVisible: String) {
     PENDIENTE("Pendiente"),

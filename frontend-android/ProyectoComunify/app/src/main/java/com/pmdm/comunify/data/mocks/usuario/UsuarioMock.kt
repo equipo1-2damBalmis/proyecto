@@ -1,5 +1,7 @@
-import com.comunidad.modelo.Usuario
-import com.comunidad.modelo.Usuario.Rol
+package com.pmdm.comunify.data.mocks.usuario
+
+import com.pmdm.comunify.models.Usuario
+import com.pmdm.comunify.models.Usuario.Rol
 import java.time.LocalDate
 
 object UsuarioMock {

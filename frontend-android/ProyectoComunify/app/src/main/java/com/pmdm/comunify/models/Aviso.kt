@@ -1,3 +1,5 @@
+package com.pmdm.comunify.models
+
 import java.time.LocalDateTime
 
 // ============================================================

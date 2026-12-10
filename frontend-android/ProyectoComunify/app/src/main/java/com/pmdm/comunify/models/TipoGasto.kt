@@ -1,4 +1,4 @@
-package com.balmistech.comunify.domain.model
+package com.pmdm.comunify.models
 
 /**
  * ORDINARIO: factura mensual normal. DERRAMA: gasto extraordinario.

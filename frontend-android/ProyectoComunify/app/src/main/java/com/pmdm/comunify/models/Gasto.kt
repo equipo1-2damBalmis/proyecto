@@ -1,4 +1,4 @@
-package com.balmistech.comunify.domain.model
+package com.pmdm.comunify.models
 
 import java.math.BigDecimal
 import java.math.RoundingMode
