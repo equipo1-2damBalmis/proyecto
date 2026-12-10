@@ -1,1 +1,105 @@
-/backend-java/Usuario/nbproject/private/
+# ============================================================
+# .gitignore de Comunify
+# Solo se sube el código y los recursos. Lo que genera cada IDE,
+# las compilaciones y la configuración de cada ordenador NO.
+# ============================================================
+
+# ---------- Sistema operativo ----------
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# ---------- Configuración local y secretos ----------
+local.properties
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ---------- Editores comunes ----------
+.vscode/
+*.code-workspace
+.history/
+
+# ============================================================
+# ANDROID (frontend-android) · Android Studio + Gradle
+# ============================================================
+.gradle/
+.kotlin/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+# Firmas de la app (nunca al repo)
+*.jks
+*.keystore
+
+# ============================================================
+# JAVA (backend-java) · NetBeans, IntelliJ, Eclipse, Maven, Gradle
+# ============================================================
+*.class
+# Paquetes compilados. El wrapper de Gradle SÍ se sube (hace falta para compilar)
+*.jar
+*.war
+*.ear
+!**/gradle/wrapper/gradle-wrapper.jar
+# Maven
+/backend-java/**/target/
+# NetBeans
+**/nbproject/private/
+/backend-java/**/nbbuild/
+/backend-java/**/dist/
+/backend-java/**/nbdist/
+.nb-gradle/
+# Eclipse
+.classpath
+.project
+.settings/
+/backend-java/**/bin/
+hs_err_pid*
+
+# ============================================================
+# WPF / C# (frontend-wpf) · Visual Studio + .NET
+# ============================================================
+.vs/
+/frontend-wpf/**/[Bb]in/
+/frontend-wpf/**/[Oo]bj/
+/frontend-wpf/**/[Dd]ebug/
+/frontend-wpf/**/[Rr]elease/
+/frontend-wpf/**/x64/
+/frontend-wpf/**/x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+# Paquetes NuGet descargados
+/frontend-wpf/**/packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+/frontend-wpf/**/artifacts/
+# Rider (.idea ya está ignorado arriba)
+*.sln.iml
+# Resultados de tests y cobertura
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
