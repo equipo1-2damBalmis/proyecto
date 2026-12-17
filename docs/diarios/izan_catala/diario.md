@@ -109,6 +109,16 @@ Al final del mes hay un cuadro resumen con horas, logros, puntos a mejorar y sig
 | **💡 Qué me llevo** |  |
 
 
+### 📅 17/12 · Sesión 4 · 🧭 🛠️
+
+| | |
+|---|---|
+| **⏱️ Cuánto** | 2 h |
+| **✅ Qué hice** | Estar en la reunión principal, para sí pegar un repaso de lo que vams a realizar, siendo así que hice la pantalla de bievenida del programa. |
+| **⚠️ Qué falló** | No fallo nada. |
+| **🔧 Cómo lo resolví** | Creación de la carpeta, y deahí la creación de la pantalla. |
+| **💡 Qué me llevo** |  |
+
 ### 📊 Cierre de mes *(parcial)*
 
 | Horas totales | Logros | A mejorar | Próximos objetivos |
