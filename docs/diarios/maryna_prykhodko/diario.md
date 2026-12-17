@@ -62,6 +62,7 @@
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
 | 01/12 | S8 | Reajuste del reparto de clases del modelo de dominio en equipo, asignación de nueva clase y definición de sus atributos, tipos de datos y relaciones. | 2.0 h | Necesidad de adaptar las responsabilidades entre clases tras reorganizar la estructura del proyecto. | Revisión conjunta de la estructura del proyecto. | Mantener el modelo de dominio flexible y bien documentado antes de codificar evita refactorizaciones costosas más adelante. |
+| 10/12 | S9 | Retrospectiva del Sprint 2 y daily para planificar el trabajo de hoy, el Sprint 3 (pantallas móviles con la paleta de colores definida, Jetpack Compose y Material 3) y repartir tareas. Descarga del proyecto creado en el repo con el `.gitignore` e inicio de mi tarea: crear la vista de la Screen principal de la app (pendiente de terminar). | 2.0 h | Errores del grupo en la gestión de commits y Pull Requests (cada uno subía lo suyo sin revisión) y un error propio en el nombre de un archivo de clase. | Acordamos asignar los Pull Requests a dos compañeros para revisarlos y hacer commits correctamente. Corregí el nombre del archivo de clase y empecé a desarrollar la Screen principal sobre el proyecto descargado. | La retrospectiva sirve para detectar fallos de flujo a tiempo; revisar los Pull Requests entre compañeros y cuidar los nombres de archivos mejora la calidad del trabajo en equipo. |
 
 <br>
 
