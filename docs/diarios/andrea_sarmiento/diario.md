@@ -80,7 +80,8 @@ Esta actividad se basaba en crear un proyecto que funcionase. Dividiendonos cada
 |Sprint | :calendar:Fecha | :pencil:Actividad | Fase de Proceso | :bulb:¿Que hemos hecho? | :clipboard:Reflexión|
 |---|---|---|---|---|---|
 | 1 | 19/11/26 | Prototipado UI/UX  | :green_circle: | En la clase de hoy hemos terminado algún que otro prompt y nos hemos dedicado a organizar el siguiente Sprint para que al llegar a la próxima clase ya sepamos lo que tenemos que hacer y así no nos entretenemos sin necesidad.  | Me he dado cuenta que creo que hemos mejorado nuestra comunicación. |
-| 2 | 24/11/26 | Modelo de dominio en C#, transpilación y mocks con IA  |:white_circle:  | No hicimos nada porque nos dedicamos a repasar AD |  |
-| 2 | 01/12/26 | Modelo de dominio en C#, transpilación y mocks con IA  |:green_circle:  | En la clase de hoy me he dedicado ha terminar el prototipado de Móvil y subirlo |  |
-| 3 | 10/12/26 | Frontend Móvil (Android + MVI): UI |:yellow_circle: |  |  |
+| 2 | 24/11/26 | Modelo de dominio en C#, transpilación y mocks con IA  | :white_circle:  | No hicimos nada porque nos dedicamos a repasar AD |  |
+| 2 | 01/12/26 | Modelo de dominio en C#, transpilación y mocks con IA  | :green_circle:  | En la clase de hoy me he dedicado ha terminar el prototipado de Móvil y subirlo |  |
+| 3 | 10/12/26 | Frontend Móvil (Android + MVI): UI | :yellow_circle: | En la clase de hoy nos hemos puesto al dia con los errores del Sprint 2, he hecho el daily y la planificacion del Sprint 3 y la retrospectiva. Pongo que la fase del proceso esta en amarilla porque no me ha dado tiempo a terminar la retrospectiva ni empezar las pantallas. |  |
+| 3 | 17/12/26 | Frontend Móvil (Android + MVI): UI | :green_circle: | En la clase de hoy nos hemos reorganizado, para ayudarnos y terminar el sprint bien. Hoy me he dedicado a terminar de la retrospectiva del otro dia del sprint 2 porque no me dió tiempo. Crear el daily de hoy además de hacer el diario del otro día proque no lo hice y me acado de dar cuenta! Y por último terminar mis pantallas de Inicio / Registro y subirlas. | La verdad siento una buena mejora, creo que nos entendemos mejor y ya nos escuchamos y nos organizamos mejor. Estoy contenta | 
 
