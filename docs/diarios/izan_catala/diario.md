@@ -98,6 +98,17 @@ Al final del mes hay un cuadro resumen con horas, logros, puntos a mejorar y sig
 | **🔧 Cómo lo resolví** | Definimos una estructura clara de carpetas y fui moviendo cada archivo a su sitio. |
 | **💡 Qué me llevo** | Que tener el repositorio bien organizado desde el principio facilita mucho el trabajo de todo el equipo. |
 
+### 📅 10/12 · Sesión 4 · 🧭 🛠️
+
+| | |
+|---|---|
+| **⏱️ Cuánto** | 3 h |
+| **✅ Qué hice** | Aparte de hacer la reunión diaria para ver lo que iba a realizar cada uno, pues he arreglado las cosas que estaban mal para que estuvieran bien |
+| **⚠️ Qué falló** | El proyecto estaba vinculado a otro repositorio, el cual no tenia que estar vinculada. |
+| **🔧 Cómo lo resolví** | Tuve que cambiar la configuración del proyecto para que estuviera bien la configuración. |
+| **💡 Qué me llevo** |  |
+
+
 ### 📊 Cierre de mes *(parcial)*
 
 | Horas totales | Logros | A mejorar | Próximos objetivos |
