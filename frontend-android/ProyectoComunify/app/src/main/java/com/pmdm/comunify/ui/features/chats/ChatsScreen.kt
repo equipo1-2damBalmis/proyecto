@@ -135,7 +135,7 @@ fun ChatsScreen(
                 )
             }
 
-            // Los 4 canales fijos, en este orden
+            // Los 4 canales fijos
             item {
                 CanalItem(
                     canal = CanalChat.PRESIDENTE,

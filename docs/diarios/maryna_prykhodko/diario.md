@@ -63,13 +63,14 @@
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- |
 | 01/12 | S8 | Reajuste del reparto de clases del modelo de dominio en equipo, asignación de nueva clase y definición de sus atributos, tipos de datos y relaciones. | 2.0 h | Necesidad de adaptar las responsabilidades entre clases tras reorganizar la estructura del proyecto. | Revisión conjunta de la estructura del proyecto. | Mantener el modelo de dominio flexible y bien documentado antes de codificar evita refactorizaciones costosas más adelante. |
 | 10/12 | S9 | Retrospectiva del Sprint 2 y daily para planificar el trabajo de hoy, el Sprint 3 (pantallas móviles con la paleta de colores definida, Jetpack Compose y Material 3) y repartir tareas. Descarga del proyecto creado en el repo con el `.gitignore` e inicio de mi tarea: crear la vista de la Screen principal de la app (pendiente de terminar). | 2.0 h | Errores del grupo en la gestión de commits y Pull Requests (cada uno subía lo suyo sin revisión) y un error propio en el nombre de un archivo de clase. | Acordamos asignar los Pull Requests a dos compañeros para revisarlos y hacer commits correctamente. Corregí el nombre del archivo de clase y empecé a desarrollar la Screen principal sobre el proyecto descargado. | La retrospectiva sirve para detectar fallos de flujo a tiempo; revisar los Pull Requests entre compañeros y cuidar los nombres de archivos mejora la calidad del trabajo en equipo. |
+| 17/12 | S10 | Realizamos la daily del equipo para organizar el trabajo, terminé de crear la vista de la pantalla Principal de la app móvil (con Jetpack Compose, Material 3 y el tema del proyecto) y subí el logo de la aplicación a los recursos (`res/drawable`). Después comprobé que toda mi parte funcionara y se viera correctamente, y preparé el Pull Request para la revisión de mis compañeros. | 2.0 h | Pequeñas dudas al integrar la vista con el tema global del proyecto (`ui/theme`) y un fallo al intentar iniciar sesión para hacer el push desde el botón de Android Studio. | Adapté los componentes para reutilizar directamente `Theme` y los mocks disponibles, subí el código y el logo por terminal a mi rama `Maryna`, y verifiqué en GitHub que el Pull Request incluyera correctamente todos mis archivos. | Comprobar tanto el resultado visual en el Preview como los archivos y recursos incluidos en el Pull Request garantiza que mi parte esté correcta y facilita la integración con el resto del equipo. |
 
 <br>
 
 ### Resumen del mes:
-* **Total de horas:** 3 h
-* **Principales logros:** Reorganización del modelo de dominio en equipo y definición completa de la nueva clase asignada (atributos, métodos y relaciones).
-* **Área de mejora:** Agilizar la sincronización de cambios estructurales del modelo entre todos los miembros del equipo.
-* **Próximos objetivos:** Definicion de todas las clases del proyecto completa
+- **Total de horas:** 6.0 h
+- **Principales logros:** Reajuste del modelo de dominio, mejora del flujo de trabajo en Git tras la retrospectiva del Sprint 2 e implementación completa de la vista de la pantalla Principal en Android (con Jetpack Compose, Material 3, integración con el tema global, mocks y subida del logo a `res/drawable`), dejándola lista en Pull Request.
+- **Área de mejora:** Mantener la disciplina en la revisión de Pull Requests, cuidar los nombres de archivos desde el inicio y aprovechar directamente los recursos globales del proyecto (`ui/theme`) para evitar retrabajo.
+- **Próximos objetivos:** Integrar la pantalla Principal en la navegación de la aplicación junto con las vistas del resto del equipo y conectar los datos con los repositorios y mocks definitivos.
 
 [Volver al índice](#índice-de-meses)
