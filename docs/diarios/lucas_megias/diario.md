@@ -47,6 +47,7 @@
 | Fecha | Sesión | Tareas | Tiempo | Problemas | Soluciones | Aprendizaje |
 | ----- | ------ | ------ | ------ | --------- | ---------- | ----------- |
 | 01/12 | :dart: S6 | Diseño en Stitch de las pantallas de escritorio con los colores y la tipografía del equipo | — | — | — | — |
+| 17/12 | :dart: S7 | Pantalla Chats de la app Android (Sprint 3, solo UI): lista de los 4 canales fijos, conversación con mensajes y variante de solo lectura del canal Avisos, navegación entre ambas y PR #17 a `main` | — | Mi rama `Lucas` iba 90 commits por detrás de `main`. La barra inferior de Chats (3 pestañas) no coincide con la de Principal (4) | Fusioné `main` en mi rama antes de empezar (sin conflictos). Dejé la diferencia de la barra apuntada en la PR para decidirla en grupo | Montar pantallas con Compose y Material 3 usando solo los colores y la tipografía del tema del equipo |
 
 **Total de horas:** —
 
