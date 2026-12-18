@@ -7,13 +7,11 @@ import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import jakarta.persistence.PrePersist;
 import jakarta.persistence.Table;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.util.Objects;
 
 /**
  * Gasto de la comunidad (una factura o una derrama).
@@ -41,7 +39,7 @@ public class Gasto {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
-    private TipoGasto tipo;
+    private TipoGasto tipo = TipoGasto.ORDINARIO;
 
     /** Importe total en euros. BigDecimal para no perder céntimos. */
     @Column(nullable = false, precision = 10, scale = 2)
@@ -66,7 +64,7 @@ public class Gasto {
     private Long registradoPorId;
 
     @Column(name = "fecha_registro", nullable = false, updatable = false)
-    private LocalDateTime fechaRegistro;
+    private LocalDateTime fechaRegistro = LocalDateTime.now();
 
     /** Constructor vacío obligatorio para JPA y Jackson. */
     public Gasto() {
@@ -87,58 +85,28 @@ public class Gasto {
         setRegistradoPorId(registradoPorId);
     }
 
-    @PrePersist
-    private void alCrear() {
-        if (fechaRegistro == null) {
-            fechaRegistro = LocalDateTime.now();
-        }
-        if (tipo == null) {
-            tipo = TipoGasto.ORDINARIO;
-        }
-    }
-
-    public boolean esDerrama() {
-        return tipo == TipoGasto.DERRAMA;
-    }
-
     // ---------- Getters y setters ----------
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
     public String getConcepto() { return concepto; }
-    public void setConcepto(String concepto) {
-        if (concepto == null || concepto.isBlank()) {
-            throw new IllegalArgumentException("El concepto no puede estar vacío");
-        }
-        this.concepto = concepto.trim();
-    }
+    public void setConcepto(String concepto) { this.concepto = concepto; }
 
     public String getDescripcion() { return descripcion; }
     public void setDescripcion(String descripcion) { this.descripcion = descripcion; }
 
     public CategoriaGasto getCategoria() { return categoria; }
-    public void setCategoria(CategoriaGasto categoria) {
-        this.categoria = Objects.requireNonNull(categoria, "La categoría es obligatoria");
-    }
+    public void setCategoria(CategoriaGasto categoria) { this.categoria = categoria; }
 
     public TipoGasto getTipo() { return tipo; }
-    public void setTipo(TipoGasto tipo) {
-        this.tipo = (tipo == null) ? TipoGasto.ORDINARIO : tipo;
-    }
+    public void setTipo(TipoGasto tipo) { this.tipo = tipo; }
 
     public BigDecimal getImporte() { return importe; }
-    public void setImporte(BigDecimal importe) {
-        if (importe == null || importe.signum() <= 0) {
-            throw new IllegalArgumentException("El importe debe ser mayor que 0");
-        }
-        this.importe = importe.setScale(2, java.math.RoundingMode.HALF_UP);
-    }
+    public void setImporte(BigDecimal importe) { this.importe = importe; }
 
     public LocalDate getFecha() { return fecha; }
-    public void setFecha(LocalDate fecha) {
-        this.fecha = Objects.requireNonNull(fecha, "La fecha es obligatoria");
-    }
+    public void setFecha(LocalDate fecha) { this.fecha = fecha; }
 
     public String getProveedor() { return proveedor; }
     public void setProveedor(String proveedor) { this.proveedor = proveedor; }

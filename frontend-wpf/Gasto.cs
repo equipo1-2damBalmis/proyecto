@@ -10,24 +10,12 @@ namespace Comunify.Desktop.Models
     /// </summary>
     public class Gasto
     {
-        private string _concepto = string.Empty;
-        private decimal _importe;
-
         [JsonPropertyName("id")]
         public long? Id { get; set; }
 
         /// <summary>Título corto, p. ej. "Factura luz zonas comunes".</summary>
         [JsonPropertyName("concepto")]
-        public string Concepto
-        {
-            get => _concepto;
-            set
-            {
-                if (string.IsNullOrWhiteSpace(value))
-                    throw new ArgumentException("El concepto no puede estar vacío");
-                _concepto = value.Trim();
-            }
-        }
+        public string Concepto { get; set; } = string.Empty;
 
         [JsonPropertyName("descripcion")]
         public string? Descripcion { get; set; }
@@ -40,16 +28,7 @@ namespace Comunify.Desktop.Models
 
         /// <summary>Importe total en euros (decimal para no perder céntimos).</summary>
         [JsonPropertyName("importe")]
-        public decimal Importe
-        {
-            get => _importe;
-            set
-            {
-                if (value <= 0)
-                    throw new ArgumentException("El importe debe ser mayor que 0");
-                _importe = Math.Round(value, 2, MidpointRounding.AwayFromZero);
-            }
-        }
+        public decimal Importe { get; set; }
 
         /// <summary>Fecha de la factura (sin hora). Sirve para agrupar por meses.</summary>
         [JsonPropertyName("fecha")]
@@ -72,17 +51,6 @@ namespace Comunify.Desktop.Models
         /// <summary>Lo pone la API al guardar.</summary>
         [JsonPropertyName("fechaRegistro")]
         public DateTime? FechaRegistro { get; set; }
-
-        // ---------- Propiedades calculadas (no se envían a la API) ----------
-
-        [JsonIgnore]
-        public bool EsDerrama => Tipo == TipoGasto.DERRAMA;
-
-        [JsonIgnore]
-        public string CategoriaVisible => Categoria.NombreVisible();
-
-        [JsonIgnore]
-        public string ImporteFormateado => Importe.ToString("C2", new System.Globalization.CultureInfo("es-ES"));
 
         // ---------- Constructores ----------
 

@@ -7,7 +7,6 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import java.time.LocalDate;
-import java.util.Objects;
 
 @Entity
 @Table(name = "usuarios")
@@ -68,20 +67,6 @@ public class Usuario {
         this.rol = rol != null ? rol : Rol.VECINO;
         this.activo = activo;
         this.fechaAlta = fechaAlta != null ? fechaAlta : LocalDate.now();
-    }
-
-    // --- Métodos de dominio ---
-
-    public boolean tienePermisosGestion() {
-        return activo && (rol == Rol.ADMINISTRADOR || rol == Rol.PRESIDENTE);
-    }
-
-    public void darDeBaja() {
-        this.activo = false;
-    }
-
-    public void reactivar() {
-        this.activo = true;
     }
 
     // --- Getters y Setters ---
