@@ -1,12 +1,8 @@
 package com.pmdm.comunify.models
 
 import java.math.BigDecimal
-import java.math.RoundingMode
-import java.text.NumberFormat
 import java.time.LocalDate
 import java.time.LocalDateTime
-import java.time.YearMonth
-import java.util.Locale
 
 /**
  * Gasto de la comunidad (una factura o una derrama).
@@ -34,22 +30,4 @@ data class Gasto(
     val registradoPorId: Long? = null,
     /** Lo pone la API al guardar. */
     val fechaRegistro: LocalDateTime? = null
-) {
-    init {
-        require(concepto.isNotBlank()) { "El concepto no puede estar vacío" }
-        require(importe.signum() > 0) { "El importe debe ser mayor que 0" }
-    }
-
-    /** true si es una derrama extraordinaria. */
-    val esDerrama: Boolean
-        get() = tipo == TipoGasto.DERRAMA
-
-    /** Mes y año del gasto, para agrupar en "Historial Gastos" (groupBy { it.mesAnio }). */
-    val mesAnio: YearMonth
-        get() = YearMonth.from(fecha)
-
-    /** Importe listo para la UI: "125,50 €". */
-    val importeFormateado: String
-        get() = NumberFormat.getCurrencyInstance(Locale("es", "ES"))
-            .format(importe.setScale(2, RoundingMode.HALF_UP))
-}
+)

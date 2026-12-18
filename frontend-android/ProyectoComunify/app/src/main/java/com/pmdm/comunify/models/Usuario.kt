@@ -26,11 +26,4 @@ data class Usuario(
         PRESIDENTE,
         ADMINISTRADOR
     }
-
-    fun tienePermisosGestion(): Boolean =
-        activo && (rol == Rol.ADMINISTRADOR || rol == Rol.PRESIDENTE)
-
-    fun darDeBaja(): Usuario = copy(activo = false)
-
-    fun reactivar(): Usuario = copy(activo = true)
 }
