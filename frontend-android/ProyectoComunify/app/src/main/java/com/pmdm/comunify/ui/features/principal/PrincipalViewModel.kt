@@ -30,6 +30,7 @@ import java.math.BigDecimal
 import java.math.RoundingMode
 import java.time.LocalDate
 import java.time.LocalDateTime
+import java.time.YearMonth
 import java.time.format.DateTimeFormatter
 import java.time.temporal.ChronoUnit
 import java.util.Locale
@@ -392,3 +393,39 @@ class PrincipalViewModel @Inject constructor() : ViewModel() {
     }
 }
 
+// ---------- Lógica que antes estaba en models/ ----------
+// Los modelos solo llevan datos, así que estos cálculos se hacen aquí.
+
+// Mes y año del gasto, para agrupar
+private val Gasto.mesAnio: YearMonth
+    get() = YearMonth.from(fecha)
+
+// Estado actualizado comprobando si ya ha pasado la fecha límite
+private fun DetalleGasto.estadoActual(hoy: LocalDate): EstadoPago =
+    if (estado == EstadoPago.PENDIENTE && hoy.isAfter(fechaLimite)) {
+        EstadoPago.VENCIDO
+    } else {
+        estado
+    }
+
+private fun DetalleGasto.estaPagado(hoy: LocalDate): Boolean =
+    estadoActual(hoy) == EstadoPago.PAGADO
+
+private fun DetalleGasto.calcularImportePendiente(hoy: LocalDate): BigDecimal =
+    if (estaPagado(hoy)) {
+        BigDecimal.ZERO.setScale(2, RoundingMode.HALF_UP)
+    } else {
+        importe.setScale(2, RoundingMode.HALF_UP)
+    }
+
+// Devuelve una copia marcada como pagada
+private fun DetalleGasto.marcarComoPagado(
+    metodo: MetodoPago,
+    nota: String? = null,
+    fecha: LocalDate = LocalDate.now()
+): DetalleGasto = copy(
+    estado = EstadoPago.PAGADO,
+    metodoPago = metodo,
+    fechaPago = fecha,
+    observaciones = nota?.trim()?.takeIf { it.isNotEmpty() } ?: observaciones
+)
