@@ -17,7 +17,6 @@ import com.pmdm.comunify.R
 import com.pmdm.comunify.ui.features.bienvenida.BienvenidaScreen
 import com.pmdm.comunify.ui.features.chats.ChatsScreen
 import com.pmdm.comunify.ui.features.principal.PrincipalScreen
-//import com.pmdm.comunify.ui.features.principal.PrincipalScreen
 import com.pmdm.comunify.ui.features.registro.LoginScreen
 import com.pmdm.comunify.ui.features.registro.RegistroScreen
 import com.pmdm.comunify.ui.theme.ComunifyTheme
