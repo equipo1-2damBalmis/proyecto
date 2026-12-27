@@ -75,6 +75,11 @@
 | Fecha | Sesión | Tareas Realizadas | Tiempo | Problemas Encontrados | Soluciones Aplicadas | Reflexión/Aprendizaje |
 | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
 | 01/12 | 📚 S10 | Modelos y mocks | 3h | Preparar las clases tanto para móvil como escritorio |  |  |
+| 10/12 | 📚 S11 | 1. Revisión Spring 2 en el cual nos asignamos clases y vistas 2.Intenté con Xusa editar el .gitignore  | 3h | 1. Estábamos creando y aceptando nosotros mismos nuestros PullRequest. 2. No conseguimos modificar y enviar los cambios desde mi rama hacia la main con el .gitignore editado |1. Asignaremos los PullRequest a otro miembro del equipo para que los revise y acepte.  | Necesitamos coordinarnos mejor para el trabajo en equipo. |
+| 17/12 | 📚 S12 | Revisión del Spring 3. Hemos revisado las clases creadas y asignamos las vistas a desarrollar por cada uno | 3h | Xusa nos hizo ver que habíamos puesto en la carpeta Models los Mocks, debiendo ser en data/mocks y algunos de estos contienen funciones, lo cual es incorrecto.Cambiar los Mocks a la carpeta correcta y corregir Mocks | Corregimos los Mocks. En UsuarioMock hay una función que al intentar quitarla, me di cuenta que está siendo usada por Pantalla Principal, así que la dejé. Deberemos corregirla. | Estudiar más sobre la estructura del proyecto, clases, models, etc. |
+
+[🔝 Volver al índice](#índice-de-meses)
+
 
 ### Leyenda de Códigos:
 - 🔥 Sesión muy productiva
