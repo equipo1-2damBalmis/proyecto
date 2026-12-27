@@ -72,4 +72,5 @@ object UsuarioMock {
     fun buscarPorId(id: Int): Usuario? = usuarios.find { it.id == id }
 
     fun listarActivos(): List<Usuario> = usuarios.filter { it.activo }
+
 }
